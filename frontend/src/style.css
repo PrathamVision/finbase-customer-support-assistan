@@ -1,0 +1,14 @@
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;600&display=swap');
+:root { --ink:#14263d; --paper:#f3f6f8; --card:#fff; --teal:#00695c; --line:#cfd9e2; --warn:#8a5a00 }
+* { box-sizing:border-box } body { margin:0; background:var(--paper); color:var(--ink); font:16px/1.55 'IBM Plex Sans',system-ui,sans-serif }
+.app { max-width:780px; margin:auto; height:100dvh; display:flex; flex-direction:column; padding:0 16px }
+header { display:flex; justify-content:space-between; align-items:center; border-bottom:3px solid var(--ink) }
+h1 { font-size:1.4rem } nav { display:flex; gap:8px; flex-wrap:wrap; padding:10px 0; flex-shrink:0 }
+button { font:inherit; cursor:pointer; background:var(--card); color:var(--ink); border:1px solid var(--line); border-radius:4px; padding:7px 12px; white-space:nowrap }
+button:disabled { opacity:.5; cursor:default } form button { background:var(--teal); color:#fff; border:0 }
+main { flex:1; overflow-y:auto } .empty { color:#53657a }
+.msg { background:var(--card); border-left:3px solid var(--teal); padding:2px 14px 8px; margin:12px 0; overflow-wrap:anywhere } .msg p { white-space:pre-wrap }
+.msg.user { background:var(--ink); color:#fff; border:0; border-radius:6px; margin-left:20% } .msg.unknown { border-color:var(--warn) }
+details { border-top:1px solid var(--line); padding:6px 0; font-size:.88rem } summary { cursor:pointer } small { display:block } blockquote { margin:6px 0; white-space:pre-wrap; color:#53657a }
+.error { color:#a32020 } form { display:flex; gap:8px; padding:12px 0 } input { flex:1; min-width:0; font:inherit; padding:9px; border:1px solid var(--line); border-radius:4px }
+:focus-visible { outline:3px solid #e0a100; outline-offset:2px }

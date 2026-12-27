@@ -1,0 +1,7 @@
+**/venv
+**/.env
+**/node_modules
+**/dist
+**/__pycache__
+backend/vector_store
+backend/.model_cache

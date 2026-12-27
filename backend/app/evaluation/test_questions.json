@@ -1,0 +1,158 @@
+[
+ {
+  "question": "What is the minimum FD deposit?",
+  "expected_source": "sample_1.pdf",
+  "expected_values": [
+   "1,000"
+  ]
+ },
+ {
+  "question": "What is the FD rate for 1 year to less than 2 years for a regular customer?",
+  "expected_source": "sample_1.pdf",
+  "expected_values": [
+   "7.50"
+  ]
+ },
+ {
+  "question": "What is the senior citizen FD rate for 1 year to less than 2 years?",
+  "expected_source": "sample_1.pdf",
+  "expected_values": [
+   "8.00"
+  ]
+ },
+ {
+  "question": "What happens on premature withdrawal of a fixed deposit?",
+  "expected_source": "sample_1.pdf",
+  "expected_values": [
+   "1.00%"
+  ]
+ },
+ {
+  "question": "How long does UPI auto-reversal take for a failed transaction?",
+  "expected_source": "sample_2.pdf",
+  "expected_values": [
+   "T+2"
+  ]
+ },
+ {
+  "question": "How much can I send by UPI right after resetting my PIN?",
+  "expected_source": "sample_2.pdf",
+  "expected_values": [
+   "5,000"
+  ]
+ },
+ {
+  "question": "What is the standard daily UPI limit?",
+  "expected_source": "sample_2.pdf",
+  "expected_values": [
+   "1,00,000"
+  ]
+ },
+ {
+  "question": "What is the Neo credit card cashback?",
+  "expected_source": "sample_3.pdf",
+  "expected_values": [
+   "1.0%"
+  ]
+ },
+ {
+  "question": "What is the annual fee for the Neo credit card?",
+  "expected_source": "sample_3.pdf",
+  "expected_values": [
+   "Zero"
+  ]
+ },
+ {
+  "question": "Which spends are excluded from credit card rewards?",
+  "expected_source": "sample_3.pdf",
+  "expected_values": [
+   "Fuel"
+  ]
+ },
+ {
+  "question": "Is the FinBase savings account zero balance?",
+  "expected_source": "sample_4.pdf",
+  "expected_values": []
+ },
+ {
+  "question": "What is the savings account interest rate?",
+  "expected_source": "sample_4.pdf",
+  "expected_values": [
+   "3.50%",
+   "6.00%",
+   "7.00%"
+  ]
+ },
+ {
+  "question": "What are the ATM charges on a savings account?",
+  "expected_source": "sample_4.pdf",
+  "expected_values": [
+   "21"
+  ]
+ },
+ {
+  "question": "What is the foreclosure charge if I close my personal loan within 18 months?",
+  "expected_source": "sample_5.pdf",
+  "expected_values": [
+   "3%",
+   "18%"
+  ]
+ },
+ {
+  "question": "What is the personal loan processing fee?",
+  "expected_source": "sample_5.pdf",
+  "expected_values": [
+   "1.5%"
+  ]
+ },
+ {
+  "question": "How much do I pay to end my loan early after two years?",
+  "expected_source": "sample_5.pdf",
+  "expected_values": [
+   "1.5%"
+  ]
+ },
+ {
+  "question": "Which documents are accepted for KYC?",
+  "expected_source": "sample_6.pdf",
+  "expected_values": [
+   "Aadhaar",
+   "PAN",
+   "Passport"
+  ]
+ },
+ {
+  "question": "What are the requirements for Video KYC?",
+  "expected_source": "sample_6.pdf",
+  "expected_values": [
+   "9:00"
+  ]
+ },
+ {
+  "question": "How quickly must I report a fraudulent transaction?",
+  "expected_source": "sample_6.pdf",
+  "expected_values": [
+   "3 calendar days"
+  ]
+ },
+ {
+  "question": "Does FinBase offer a 30-year home loan?",
+  "expected_source": null,
+  "expected_values": []
+ },
+ {
+  "question": "What is today's gold price?",
+  "expected_source": null,
+  "expected_values": []
+ },
+ {
+  "question": "Can I buy cryptocurrency through FinBase?",
+  "expected_source": null,
+  "expected_values": []
+ },
+ {
+  "question": "Who won the last cricket World Cup?",
+  "expected_source": null,
+  "expected_values": []
+ }
+]
